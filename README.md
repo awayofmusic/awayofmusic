@@ -19,7 +19,7 @@ jai build_thegame.jai -import_dir "." <br>
 <br><br>
 settings/generated_FILE_NAME -> settings/FILE_NAME update as needed. <br>
 For example settings/generated_input_mapping -> settings/input_mapping <br>
-on Linux replace TERMINAL_TOGGLE from ctrl+alt+t if needed for example. <br>
+on Linux replace TERMINAL_TOGGLE from ctrl+alt+t if needed. <br>
 <br><br>
 
 Copyright © 2026-Present Tristano Tenaglia. All rights reserved. License conditions apply.
