@@ -15,6 +15,11 @@ git clone https://github.com/asmvik/miniaudio-jai commit 8e8e78e4b481d9f237c667f
 git clone https://github.com/arjenwitteveen/jai-midi commit 2f7eb96c40eeb8773a765cbae63db51b59503a55 <br>
 git clone https://github.com/rluba/jaison commit 9a407e903d64437ee34d0b0ee6fe7a06095a44d6 <br>
 jai build_thegame.jai -import_dir "." <br>
+
+<br><br>
+settings/generated_FILE_NAME -> settings/FILE_NAME update as needed. <br>
+For example settings/generated_input_mapping -> settings/input_mapping <br>
+on Linux replace TERMINAL_TOGGLE from ctrl+alt+t if needed for example. <br>
 <br><br>
 
 Copyright © 2026-Present Tristano Tenaglia. All rights reserved. License conditions apply.
