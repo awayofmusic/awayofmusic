@@ -772,8 +772,10 @@ if(Window) {
 		}
 		// print("delta time = %\n", delta_time);
 		// print("delta time = %, target_sec_per_frame=%, target_fps=%\n", delta_time, target_sec_per_frame, target_fps);
+		#if 0 {
 		if delta_time > 3 * target_sec_per_frame {
 		    log_error("Did not hit 3x frame target % and dt is %\n", target_sec_per_frame, delta_time);
+		}
 		}
 	}
 

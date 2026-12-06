@@ -5737,8 +5737,9 @@ INPUT_MAPPINGS_REL_PATH);
 							cc_params[2] <= MIDI_DATA_BYTE_MAX &&
 							cc_params[3] <= MIDI_CHANNEL_MAX;
 						if is_valid {
-							valid_msg, cc_msg := create_midi_message(cc_params);
-							if valid_msg {
+							// valid_msg, cc_msg := create_midi_message(cc_params);
+							cc_msg := create_midi_message(MIDI_Status.Control_Change, cc_params[1], cc_params[2], cc_params[3]);
+							// if valid_msg {
 								if perm.all_midi_outs.count > 0 {
 				        			sent_message : bool = send_midi_message(perm.all_midi_outs[0], cc_msg);
 				        			if sent_message append(*sb, "midi_msg success.\n");
@@ -5746,9 +5747,9 @@ INPUT_MAPPINGS_REL_PATH);
 				        		} else {
 									append(*sb, "No midi output ports available.\n");
 				        		}
-							} else {
-								append(*sb, "Invalid midi data for 'cc'.\n");
-			        		}
+							// } else {
+							// 	append(*sb, "Invalid midi data for 'cc'.\n");
+			        		// }
 			        	} else {
 							//TODO Could output valid command to terminal with examples
 							append(*sb, "Invalid 'midi_msg cc' command.\n");
