@@ -17,7 +17,7 @@ on Linux replace TERMINAL_TOGGLE from ctrl+alt+t if needed. <br>
 https://discord.gg/dTZ472Wqxw
 <br><br>
 
-To Build (from base directory) : <br>
+To Build (from base directory, jai beta 0.2.019) : <br>
 git clone https://github.com/asmvik/miniaudio-jai commit 8e8e78e4b481d9f237c667f655326f8f873afe08 <br>
 git clone https://github.com/arjenwitteveen/jai-midi commit 2f7eb96c40eeb8773a765cbae63db51b59503a55 <br>
 git clone https://github.com/rluba/jaison commit 9a407e903d64437ee34d0b0ee6fe7a06095a44d6 <br>
